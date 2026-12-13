@@ -26,7 +26,9 @@ print(x.imag)
 ## Output
 
 (3+4j)
+
 3.0
+
 4.0
 
 ## Result
